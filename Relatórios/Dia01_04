@@ -1,0 +1,10 @@
+- Durante a reunião, foi definido a periodicidade das reuniões, que previamente tinha sido conversado de forma parcial. 
+As reuniões, como também foi conversado nesse encontro, tem o intuito de definir pontos importantes a respeito dos projetos, e também 
+criar uma periodicidade para entrega de resultados do andamento do projeto. Esses pontos foram acordados entre orientador e orientado.
+	Sobre a entrega referente a este dia: O orientado apresentou uma comunicação de dados funcional entre a placa ESP32 e um programa 
+python. Os dados enviados eram da distância, captados pelo sensor hc-sr04 (Ultrassônico), e foram enviados com o protocolo UDP, ainda 
+sem implementação de algoritmo de segurança. Os dados eram recebidos no programa python e resultavam em um gráfico.
+	Como próximos passos, também foi definido que a entrega parcial do projeto (TG 1) seria um identificador do engarrafamento fantasma,
+baseado no que já foi feito, mas ainda necessitando da implementação do dashboard, algoritmo de segurança e também processamento de 
+dados mais refinado.
+
