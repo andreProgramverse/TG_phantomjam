@@ -1,0 +1,7 @@
+- O tópico principal da reunião do dia 22 foi o de demonstrar ideias de como seriam feito o tratamento dos dados enviados pelo ESP32 
+até o sistema do computador. Dois métodos foram pontuados como mais adequados: Filtro gaussiano ou média móvel. O motivo de 
+implementar esse tratamento é facilitar a identificação do comportamento do gráfico (Curva de sino invertido). Após uma conversa com 
+o professor orientador, foi decidido que isso seria colocado, neste momento, em segundo plano, definindo como principal prioridade a 
+criação de um dashboard para demonstrar em tempo real os dados recebidos pelo sensor hc-sr04. A entrega do dashboard foi definida para
+o próximo encontro. Como tópicos secundários do encontro, foi discutido como a apresentação parcial poderia ser conduzida, além da 
+confecção do relatório parcial. A apresentação está prevista para meio de junho
